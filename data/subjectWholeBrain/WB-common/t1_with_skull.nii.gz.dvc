@@ -1,0 +1,5 @@
+outs:
+- md5: e79b9544b73ffe5c5b46d60fe3a6a2e1
+  size: 17967977
+  hash: md5
+  path: t1_with_skull.nii.gz
